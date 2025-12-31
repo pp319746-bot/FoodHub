@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feedback</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="feedback.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Foodie Hub</h1>
+      <p>We value your feedback</p>
+    </header>
+
+    <section class="feedback-container">
+      <h2>Customer Feedback</h2>
+      <form>
+        <label>Name</label>
+        <input type="text" placeholder="Your Name" required />
+
+        <label>Email</label>
+        <input type="email" placeholder="Your Email" required />
+
+        <label>Rating</label>
+        <select required>
+          <option value="">Select Rating</option>
+          <option>⭐ Excellent</option>
+          <option>⭐⭐ Good</option>
+          <option>⭐⭐⭐ Average</option>
+          <option>⭐⭐⭐⭐ Poor</option>
+        </select>
+
+        <label>Feedback</label>
+        <textarea placeholder="Write your feedback here..." required></textarea>
+        <button type="submit"><a href="index.html">Submit Feedback</a></button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2026 Foodie Hub</p>
+    </footer>
+  </body>
+</html>

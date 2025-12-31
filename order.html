@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Place Order</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="order.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Foodie Hub</h1>
+      <p>Place Your Order</p>
+    </header>
+
+    <section class="order-container">
+      <h2>Order Details</h2>
+      <form>
+        <label>Food Item</label>
+        <select required>
+          <option value="">Select Item</option>
+          <option>Burger</option>
+          <option>Pizza</option>
+          <option>Biryani</option>
+          <option>Pasta</option>
+        </select>
+
+        <label>Quantity</label>
+        <input type="number" min="1" value="1" required />
+
+        <label>Name</label>
+        <input type="text" placeholder="Your Name" required />
+
+        <label>Address</label>
+        <textarea placeholder="Delivery Address" required></textarea>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Mobile Number" required />
+
+        <button type="submit"><a href="confirm.html">Confirm Order</a></button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2025 Foodie Hub</p>
+    </footer>
+  </body>
+</html>
